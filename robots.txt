@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evriendml-cmyk.github.io/evriend-site/sitemap.xml
